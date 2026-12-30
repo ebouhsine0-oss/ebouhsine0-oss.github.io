@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Houssein Bouhsine · Élève-ingénieur en cybersécurité</title>
+<meta name="description" content="Portfolio d’El Houssein Bouhsine, élève-ingénieur en cybersécurité à l’ESI Rabat.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top">El Houssein Bouhsine</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#certifs">Certifications</a><a href="#apropos">À propos</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <p class="pill">À la recherche d’un premier stage</p>
+    <h1>Élève-ingénieur en cybersécurité qui apprend en construisant.</h1>
+    <p>Je suis El Houssein Bouhsine, en première année à l’<strong>ESI Rabat</strong>, après une licence en mathématiques appliquées. Je travaille sur Linux, la programmation en C et les réseaux.</p>
+    <p><a class="btn" href="#projets">Voir mes projets</a> <a class="btn ghost" href="https://github.com/ebouhsine0-oss">GitHub</a></p>
+  </div>
+  <div>
+    <div class="photo"><span>EB</span><img src="photo.jpg" alt="El Houssein Bouhsine" onerror="this.remove()"></div>
+    <div class="term"><div class="dots">~/elhoussein</div><pre id="term">$ whoami
+el-houssein · cybersécurité @ ESI Rabat
+$ ls projets/
+shell  semaphores  sokoban  classe
+$ status --stage
+disponible</pre></div>
+  </div>
+</div>
+
+<div class="stats">
+  <div><b data-count="4">4</b>projets présentés</div>
+  <div><b data-count="3">3</b>langages : C, Python, JavaScript</div>
+  <div><b data-count="2">2</b>certifications Cisco</div>
+  <div><b data-count="3">3</b>langues parlées</div>
+</div>
+
+<section id="projets">
+  <h2>Projets</h2>
+  <div class="grid">
+    <article class="card reveal">
+      <pre class="cover">$ ./minishell
+> ls | fork → exec → wait</pre>
+      <p class="tag">Système · C</p>
+      <h3>Mini-interpréteur de commandes Linux</h3>
+      <p>Un shell minimal qui lit les commandes, les analyse et les exécute.</p>
+      <details><summary>Détails</summary><p>Il crée des processus fils avec les appels système POSIX fork, exec et wait.</p></details>
+    </article>
+    <article class="card reveal">
+      <pre class="cover">P(s);
+  /* section critique */
+V(s);</pre>
+      <p class="tag">Systèmes d’exploitation · C</p>
+      <h3>Sémaphores à partir de zéro</h3>
+      <p>Réimplémentation des sémaphores sans bibliothèque dédiée.</p>
+      <details><summary>Détails</summary><p>Objectif : comprendre la synchronisation entre processus et les sections critiques.</p></details>
+    </article>
+    <article class="card reveal">
+      <pre class="cover">#######
+#@ $ .#
+#######</pre>
+      <p class="tag">Jeu · C</p>
+      <h3>Sokoban</h3>
+      <p>Un jeu de réflexion écrit en C.</p>
+      <details><summary>Détails</summary><p>Gestion de la grille, des déplacements du joueur et des caisses, détection de la fin de niveau.</p></details>
+    </article>
+    <article class="card reveal">
+      <pre class="cover">étudiants ─ cours ─ infos</pre>
+      <p class="tag">Application</p>
+      <h3>Plateforme de gestion de classe</h3>
+      <p>Organiser les étudiants, les cours et les informations pédagogiques.</p>
+    </article>
+  </div>
+</section>
+
+<section id="parcours">
+  <h2>Parcours</h2>
+  <ol class="line">
+    <li class="reveal"><span>En cours</span><h3>Cycle ingénieur en cybersécurité, 1re année</h3><p>ESI Rabat (École des Sciences de l’Information)</p></li>
+    <li class="reveal"><span>2026</span><h3>Licence en mathématiques appliquées</h3><p>Faculté des Sciences Semlalia, Université Cadi Ayyad, Marrakech</p></li>
+  </ol>
+</section>
+
+<section id="certifs">
+  <h2>Certifications</h2>
+  <div class="grid">
+    <div class="card reveal"><p class="tag">Cisco</p><h3>Introduction to Cybersecurity</h3></div>
+    <div class="card reveal"><p class="tag">Cisco</p><h3>Basics of Cisco Network Associates (CCNA)</h3></div>
+  </div>
+</section>
+
+<section id="apropos">
+  <h2>À propos</h2>
+  <p>Originaire de Marrakech, j’étudie à Rabat. Je cherche à contribuer à des projets concrets de sécurité informatique.</p>
+  <div class="grid">
+    <div><h3>Langages et web</h3><p>C, Python, JavaScript, HTML, CSS</p></div>
+    <div><h3>Système et réseaux</h3><p>Linux, bases des réseaux Cisco</p></div>
+    <div><h3>Langues</h3><p>Arabe (maternelle), français et anglais (intermédiaire)</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Un stage à proposer ?</h2>
+  <p>Écrivez-moi par e-mail.</p>
+  <p><a class="btn" href="mailto:e.bouhsine0@gmail.com">e.bouhsine0@gmail.com</a> <button class="btn ghost" id="copy">Copier l’adresse</button></p>
+</section>
+</main>
+<footer>© 2026 El Houssein Bouhsine</footer>
+<script src="script.js"></script>
+</body>
+</html>
